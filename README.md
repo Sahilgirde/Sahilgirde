@@ -22,6 +22,7 @@ B.Tech graduate in **Artificial Intelligence & Machine Learning** (CGPA: **8.25/
 
 ### Featured Projects
 - **[`pancreatic-cancer-fullstack`](https://github.com/Sahilgirde/pancreatic-cancer-fullstack)** — **Pancreatic Cancer AI Detection System (Full Stack Java & Hybrid Quantum-ML)**: 3-tier medical AI web platform (React 18 + TypeScript, Spring Boot 3.5 / MySQL 8.0, Python ResNet18 + 4-qubit PennyLane quantum microservice; **99.31% val accuracy, 1.0000 ROC-AUC, 0.9920 F1** on 1,431 CT scans). Earlier prototype: [`quantum-cnn-streamlit`](https://github.com/Sahilgirde/quantum-cnn-streamlit).
+- **[`sales-analytics-dashboard`](https://github.com/Sahilgirde/sales-analytics-dashboard)** — Full-stack Sales Analytics Dashboard with machine learning insights (FastAPI, Python, SQL, React, Tailwind CSS).
 - **[`HospitalRoutingConsoleApp`](https://github.com/Sahilgirde/HospitalRoutingConsoleApp)** — Core Java, JDBC & MySQL console application.
 - **[`online-shopping-system-java`](https://github.com/Sahilgirde/online-shopping-system-java)** — Java online shopping system demonstrating OOP and Core Java fundamentals.
 - **[`Fashion_Retail_Insights`](https://github.com/Sahilgirde/Fashion_Retail_Insights)** — Multi-brand fashion retail EDA and visual reporting (Python, Pandas, Matplotlib, Seaborn).
